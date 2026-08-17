@@ -1,7 +1,8 @@
 # 👋 Welcome to my profile!
 
-## 💽 Studying Informatics Engineering @ FEUP:
-3rd year student. Check out all of the cool projects I've done throughout the course!
+## 💽 Studying:
+Currently at the 1st year of the Master's Degree in Software Engineering @ FEUP.
+I have finished my Bachelor's Degree in Informatics and Computing Engineering @ FEUP.
 
 ## 📂 Projects:
 I've worked with multiple languages and frameworks.
