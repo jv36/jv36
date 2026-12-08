@@ -4,10 +4,6 @@
 Currently at the 1st year of the Master's Degree in Software Engineering @ FEUP.
 I have finished my Bachelor's Degree in Informatics and Computing Engineering @ FEUP.
 
-## 📂 Projects:
-I've worked with multiple languages and frameworks.
-Working with React, Next.js, Java and Quarkus at the moment.
-
 ### 📊 My stats:
 It's always nice to maintain a good streak!
 <div align="left">
@@ -16,13 +12,6 @@ It's always nice to maintain a good streak!
 
 ### 🎧 What I've been listening to:
 ![My scrobbles](https://lastfm-recently-played.vercel.app/api?user=joaovicente36)
-
-<div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-</div>
-
-
-
 
 <!--
 **jv36/jv36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
